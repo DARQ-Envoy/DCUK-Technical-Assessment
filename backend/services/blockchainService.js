@@ -25,7 +25,7 @@ class BlockchainService {
     } else {
       // Use real blockchain provider
       // Default to Sepolia for testnet NFTs
-      const rpcUrl = process.env.ETHEREUM_RPC_URL || 'https://rpc.sepolia.org';
+      const rpcUrl = process.env.ETHEREUM_RPC_URL;
       this.provider = new ethers.JsonRpcProvider(rpcUrl);
       this.isMock = false;
       console.log('✅ Connected to blockchain network:', rpcUrl);
